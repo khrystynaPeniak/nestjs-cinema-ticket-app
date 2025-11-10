@@ -4,6 +4,6 @@ import { ShowtimesController } from './showtimes.controller';
 
 @Module({
   providers: [ShowtimesService],
-  controllers: [ShowtimesController]
+  controllers: [ShowtimesController],
 })
 export class ShowtimesModule {}
