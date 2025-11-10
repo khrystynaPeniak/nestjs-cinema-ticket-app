@@ -7,6 +7,7 @@ import { UsersModule } from './users/users.module';
 import { MoviesModule } from './movies/movies.module';
 import { HallsModule } from './halls/halls.module';
 import { ShowtimesModule } from './showtimes/showtimes.module';
+import { BookingsModule } from './bookings/bookings.module';
 
 @Module({
   imports: [
@@ -19,6 +20,7 @@ import { ShowtimesModule } from './showtimes/showtimes.module';
     MoviesModule,
     HallsModule,
     ShowtimesModule,
+    BookingsModule,
   ],
   providers: [
     {
