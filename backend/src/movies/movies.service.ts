@@ -45,6 +45,18 @@ export class MoviesService {
   async findOne(id: string): Promise<Movie> {
     const movie = await this.prisma.movie.findUnique({
       where: { id },
+      include: {
+        showtimes: {
+          where: {
+            startTime: { gte: new Date() },
+          },
+          orderBy: { startTime: 'asc' },
+          take: 10,
+          include: {
+            hall: true,
+          },
+        },
+      },
     });
 
     if (!movie) {
