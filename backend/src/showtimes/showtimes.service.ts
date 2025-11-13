@@ -33,7 +33,6 @@ export class ShowtimesService {
     const startTime = new Date(dto.startTime);
     const endTime = new Date(startTime.getTime() + movie.duration * 60000);
 
-    // Перевірка конфліктів з іншими сеансами
     const conflictingShowtime = await this.prisma.showtime.findFirst({
       where: {
         hallId: dto.hallId,
